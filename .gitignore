@@ -1,0 +1,16 @@
+# 忽略所有数据集文件 (因为太大了)
+data/
+*.csv
+*.mat
+*.xlsx
+
+# 忽略 PyCharm 和 VSCode 的配置文件夹
+.idea/
+.vscode/
+
+# 忽略 Python 编译缓存
+__pycache__/
+*.pyc
+
+# 忽略 Jupyter 缓存
+.ipynb_checkpoints/
